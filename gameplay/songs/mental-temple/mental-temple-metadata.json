@@ -1,0 +1,36 @@
+{
+ "version": "2.2.9",
+ "songName": "Mental Temple",
+ "artist": "niffirg",
+ "charter": "Srife5",
+ "offsets": { },
+ "playData": {
+  "difficulties": [
+   "normal"
+  ],
+  "characters": {
+   "player": "ena-bf",
+   "opponent": "ena",
+   "opponentVocals": [
+    "ena"
+   ],
+   "playerVocals": [
+    "ena-bf"
+   ]
+  },
+  "stage": "mental-temple",
+  "noteStyle": "funkin",
+  "album": "tpl-album",
+  "stickerPack": "tpl-stickers",
+  "previewEnd": 0.000586956552891291
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.7",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 162,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

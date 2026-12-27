@@ -1,0 +1,14 @@
+[
+  {
+    "op": "add",
+    "path": "/entries/-",
+    "value": {
+      "header": "Weekly",
+      "body": [
+        {
+          "line": "RedRain0o0"
+        }
+      ]
+    }
+  }
+]

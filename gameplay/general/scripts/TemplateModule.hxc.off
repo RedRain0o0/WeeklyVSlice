@@ -1,0 +1,40 @@
+import funkin.play.PlayState;
+import funkin.modding.module.Module;
+
+// A Module is global: it receives events in every menu and song. See HOOKS.md.
+/**
+ * WHAT THIS IS: A module: global code, not tied to any song.
+ * RUNS: in menus and in songs.
+ * The number in super() is the priority. Lower runs first.
+ * This file is OFF. Rename it to remove ".off" from the end to turn it on.
+ *
+ * TRY IT: copy an example below into the class (inside its { } braces) and remove the // marks.
+ * If the class already has that function, add the lines to it instead of writing it twice.
+ *
+ *   // override function onBeatHit(event) {
+ *   //   super.onBeatHit(event);
+ *   //   if (event.beat % 4 == 0) PlayState.instance.camGame.zoom += 0.03;
+ *   // }
+ *
+ *   // override function onSongStart(event) {
+ *   //   super.onSongStart(event);
+ *   //   trace("The song began!");
+ *   // }
+ *
+ *   // override function onStateChangeEnd(event) {
+ *   //   super.onStateChangeEnd(event);
+ *   //   trace("A new screen opened");
+ *   // }
+ */
+class TemplateModule extends Module
+{
+  public function new()
+  {
+    super('tpl-module', 1000);
+  }
+
+  override function onSongStart(event)
+  {
+    trace('A song started');
+  }
+}

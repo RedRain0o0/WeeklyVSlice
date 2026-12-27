@@ -1,0 +1,35 @@
+{
+  "version": "1.1.0",
+  "name": "Template Box",
+  "assetPath": "gameplay/dialogue/boxes/tpl-box/box",
+  "isPixel": false,
+  "flipX": false,
+  "flipY": false,
+  "offsets": [
+    -522,
+    16
+  ],
+  "scale": 2,
+  "text": {
+    "offsets": [
+      57,
+      84
+    ],
+    "width": 930,
+    "size": 42,
+    "color": "#000000",
+    "fontFamily": "Arial",
+    "shadowColor": "#CCCCCC",
+    "shadowWidth": 1
+  },
+  "animations": [
+    {
+      "name": "enter",
+      "prefix": "enter"
+    },
+    {
+      "name": "normal",
+      "prefix": "normal"
+    }
+  ]
+}

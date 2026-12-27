@@ -1,0 +1,43 @@
+import funkin.assets.Paths as NewPaths;
+import funkin.play.PlayState;
+import funkin.play.cutscene.CutsceneQueue;
+import funkin.play.cutscene.type.CutsceneType;
+import funkin.play.song.Song;
+
+class MentalTempleSong extends Song {
+  var seenIntro:Bool = false;
+  var seenEnding:Bool = false;
+
+  public function new() {
+    super('mental-temple');
+  }
+
+  function findVideo(name:String) {
+    for (ext in ['mp4', 'mkv']) {
+      var video = NewPaths.video('gameplay/songs/mental-temple/' + name, ext, false);
+      if (video.exists()) return video;
+    }
+    return null;
+  }
+
+  function addVideo(queue, video) {
+    queue.queueCutscene('gameover', CutsceneType.VIDEO, {storyOnly: false, videoAsset: video});
+  }
+
+  // TODO: Death Video (If setting enabled)
+  /*override function onSongEnd(event) {
+    super.onSongEnd(event);
+    if (seenEnding || PlayState.instance.isChartingMode) return;
+
+    var video = findVideo('ending');
+    if (video == null) return; // no ending video: finish normally
+
+    seenEnding = true;
+    event.cancel();
+    PlayState.instance.gameplayState.enterCutscene();
+
+    var queue = new CutsceneQueue('tpl-ending');
+    addVideo(queue, video);
+    PlayState.instance.cutscenePlayer.playQueue(queue); // the game finishes the song afterwards
+  }*/
+}

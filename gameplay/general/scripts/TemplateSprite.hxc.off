@@ -1,0 +1,24 @@
+import funkin.graphics.FunkinSprite;
+
+// Reusable helper class. Use from another script: new TemplateSprite(0, 0)
+/**
+ * WHAT THIS IS: Your own helper class.
+ * RUNS: only when another script makes one with new.
+ * Good for code you reuse in several places.
+ * This file is OFF. Rename it to remove ".off" from the end to turn it on.
+ *
+ * TRY IT: copy an example below into the class (inside its { } braces) and remove the // marks.
+ * If the class already has that function, add the lines to it instead of writing it twice.
+ *
+ *   // // In a stage script:
+ *   // // var box = new TemplateSprite(100, 100);
+ *   // // box.makeSolidColor(50, 50, 0xFFFF0000);
+ *   // // add(box);
+ */
+class TemplateSprite extends FunkinSprite
+{
+  public function new(x:Float, y:Float)
+  {
+    super(x, y);
+  }
+}

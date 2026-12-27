@@ -1,0 +1,78 @@
+{
+ "version": "1.0.2",
+ "name": "Mental Temple",
+ "props": [
+  {
+   "assetPath": "sky",
+   "name": "Sky",
+   "position": [-685, -506],
+   "scale": 1,
+   "scroll": [0.65, 0.65]
+  },
+  {
+   "assetPath": "hill_floor",
+   "name": "Hill Floor",
+   "position": [-756, 512],
+   "scale": 1,
+   "zIndex": 6
+  },
+  {
+   "assetPath": "clouds",
+   "name": "Clouds",
+   "position": [-712, -513],
+   "scale": 1,
+   "scroll": [0.75, 0.75],
+   "zIndex": 1
+  },
+  {
+   "assetPath": "far_places",
+   "name": "Far Places",
+   "position": [289, -14],
+   "scale": 1,
+   "scroll": [0.8, 0.8],
+   "zIndex": 2
+  },
+  {
+   "assetPath": "more_hills",
+   "name": "More Hills",
+   "position": [-747, 267],
+   "scale": 1,
+   "scroll": [0.85, 0.85],
+   "zIndex": 3
+  },
+  {
+   "assetPath": "hills_back",
+   "name": "Hills Back",
+   "position": [-667, 267],
+   "scale": 1,
+   "scroll": [0.9, 0.9],
+   "zIndex": 4
+  },
+  {
+   "assetPath": "hourglasses_bg",
+   "name": "Hourglasses BG",
+   "position": [-420, 117],
+   "scale": 1,
+   "scroll": [0.95, 0.95],
+   "zIndex": 5
+  }
+ ],
+ "characters": {
+  "bf": {
+   "cameraOffsets": [-405, -230],
+   "position": [1200, 750],
+   "zIndex": 300
+  },
+  "dad": {
+   "cameraOffsets": [360, -125],
+   "position": [120, 770],
+   "zIndex": 200
+  },
+  "gf": {
+   "cameraOffsets": [0, 0],
+   "position": [751.5, 787],
+   "zIndex": 100
+  }
+ },
+ "cameraZoom": 0.55
+}

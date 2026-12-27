@@ -1,0 +1,7 @@
+Base game files in this folder. Put a file here with the SAME name to replace it.
+Do not add a file unless you mean to replace it.
+
+health-bar.png
+sounds/miss-note-1.ogg
+sounds/miss-note-2.ogg
+sounds/miss-note-3.ogg

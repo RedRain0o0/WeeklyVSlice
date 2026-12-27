@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "name": "Template Speaker",
+  "assetPath": "gameplay/dialogue/speakers/tpl-speaker/portrait",
+  "flipX": false,
+  "isPixel": false,
+  "scale": 2,
+  "offsets": [
+    276,
+    -149
+  ],
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "idle"
+    },
+    {
+      "name": "talk",
+      "prefix": "talk"
+    }
+  ]
+}

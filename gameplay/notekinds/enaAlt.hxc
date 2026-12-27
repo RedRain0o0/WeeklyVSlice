@@ -1,0 +1,11 @@
+import funkin.play.notes.notekind.NoteKind;
+
+class EnaAltNoteKind extends NoteKind
+{
+  public function new()
+  {
+    super('enaAlt', 'Ena Alternate Animation (Tweak 3)');
+
+    // NOTE: Implemented in parents-christmas.hxc
+  }
+}

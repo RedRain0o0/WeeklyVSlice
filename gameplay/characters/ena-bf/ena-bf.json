@@ -1,0 +1,55 @@
+{
+ "version": "1.0.2",
+ "name": "Ena Boyfriend",
+ "assetPath": "ena_bf",
+ "renderType": "sparrow",
+ "scale": 1,
+ "healthIcon": {
+  "flipX": false,
+  "id": "ena-bf",
+  "isPixel": false,
+  "offsets": [0, 0],
+  "scale": 1,
+  "shouldBop": true
+ },
+ "offsets": [0, 0],
+ "cameraOffsets": [0, 0],
+ "isPixel": false,
+ "singTime": 4,
+ "animations": [
+  {
+   "name": "idle",
+   "prefix": "ena bf idle"
+  },
+  {
+   "name": "singLEFT",
+   "offsets": [29, 0],
+   "prefix": "ena bf left"
+  },
+  {
+   "name": "singDOWN",
+   "offsets": [47, -103],
+   "prefix": "ena bf down"
+  },
+  {
+   "name": "singUP",
+   "offsets": [-34, 16],
+   "prefix": "ena bf up"
+  },
+  {
+   "name": "singRIGHT",
+   "offsets": [-53, -6],
+   "prefix": "ena bf right"
+  }
+ ],
+ "startingAnimation": "idle",
+ "flipX": true,
+ "atlasSettings": {
+  "applyStageMatrix": false,
+  "cacheOnLoad": false,
+  "filterQuality": 1,
+  "postStageMatrixApply": false,
+  "swfMode": true,
+  "useRenderTexture": false
+ }
+}

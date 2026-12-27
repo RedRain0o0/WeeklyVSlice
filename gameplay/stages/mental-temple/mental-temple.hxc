@@ -1,0 +1,9 @@
+import funkin.play.stage.Stage;
+
+class MentalTemple extends Stage
+{
+  public function new()
+  {
+    super('mental-temple');
+  }
+}

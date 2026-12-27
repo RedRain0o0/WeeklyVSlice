@@ -1,0 +1,10 @@
+Mod Menu characters. Enable your mod and they replace the electrocuted Boyfriend and Girlfriend.
+
+mod-bf/ and mod-gf/   Texture atlas: Animation.json, spritemap1.json, spritemap1.png
+mod-bf.json, mod-gf.json   Position (offsets) and wire settings
+
+Frame labels: "idle", "electrocuted", and optionally "crispy" + "crispy loop".
+If you supply only one of the two characters, an empty chair takes the other seat.
+The templates are matched to the base game size and position. Keep your art the same size,
+or adjust "offsets" (positive X = right, positive Y = down) and "scale" (default 0.7).
+"hasCustomWires": true hides the game's own wire, for art that draws its wire itself.

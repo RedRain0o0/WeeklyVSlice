@@ -1,0 +1,23 @@
+import funkin.ui.freeplay.backcards.BackingCard;
+
+/**
+ * WHAT THIS IS: The card behind the Freeplay song list.
+ * RUNS: while Freeplay is open as this player.
+ * Runs in the menu, not in songs.
+ * This file is OFF. Rename it to remove ".off" from the end to turn it on.
+ *
+ * TRY IT: copy an example below into the class (inside its { } braces) and remove the // marks.
+ * If the class already has that function, add the lines to it instead of writing it twice.
+ *
+ *   // override function onBeatHit(event) {
+ *   //   super.onBeatHit(event);
+ *   //   trace("Menu beat");
+ *   // }
+ */
+class TemplateBackingCard extends BackingCard
+{
+  public function new()
+  {
+    super('tpl-player');
+  }
+}

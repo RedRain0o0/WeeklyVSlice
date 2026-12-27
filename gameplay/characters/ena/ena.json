@@ -1,0 +1,79 @@
+{
+ "version": "1.0.2",
+ "name": "Ena",
+ "assetPath": "ena",
+ "renderType": "sparrow",
+ "scale": 1,
+ "healthIcon": {
+  "flipX": false,
+  "id": "ena",
+  "isPixel": false,
+  "offsets": [0, 0],
+  "scale": 1,
+  "shouldBop": true
+ },
+ "offsets": [0, 0],
+ "cameraOffsets": [0, 0],
+ "isPixel": false,
+ "singTime": 8,
+ "animations": [
+  {
+   "name": "idle",
+   "prefix": "idle"
+  },
+  {
+   "frameIndices": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+   "name": "singLEFT",
+   "offsets": [383, -140],
+   "prefix": "left"
+  },
+  {
+   "frameIndices": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+   "name": "singDOWN",
+   "offsets": [4, -251],
+   "prefix": "down"
+  },
+  {
+   "frameIndices": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+   "name": "singUP",
+   "offsets": [26, 40],
+   "prefix": "up"
+  },
+  {
+   "frameIndices": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+   "name": "singRIGHT",
+   "offsets": [8, -42],
+   "prefix": "right"
+  },
+  {
+   "name": "singDOWN-alt",
+   "offsets": [4, -251],
+   "prefix": "downalt"
+  },
+  {
+   "name": "singLEFT-alt",
+   "offsets": [383, -140],
+   "prefix": "leftalt"
+  },
+  {
+   "name": "singRIGHT-alt",
+   "offsets": [8, 4],
+   "prefix": "rightalt"
+  },
+  {
+   "name": "singUP-alt",
+   "offsets": [26, 40],
+   "prefix": "upalt"
+  }
+ ],
+ "startingAnimation": "idle",
+ "flipX": false,
+ "atlasSettings": {
+  "applyStageMatrix": false,
+  "cacheOnLoad": false,
+  "filterQuality": 1,
+  "postStageMatrixApply": false,
+  "swfMode": true,
+  "useRenderTexture": false
+ }
+}

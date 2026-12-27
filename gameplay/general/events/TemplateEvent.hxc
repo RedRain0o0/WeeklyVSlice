@@ -1,0 +1,39 @@
+import funkin.play.PlayState;
+import funkin.play.event.SongEvent;
+
+// Appears in the Chart Editor event list.
+/**
+ * WHAT THIS IS: A song event: an action you place on the Chart Editor timeline.
+ * RUNS: handleEvent() runs when the song reaches it.
+ * getEventSchema() builds the boxes you fill in; read them with data.getString("name").
+ * This file is ON.
+ *
+ * TRY IT: copy an example below into the class (inside its { } braces) and remove the // marks.
+ * If the class already has that function, add the lines to it instead of writing it twice.
+ *
+ *   // override function handleEvent(data) {
+ *   //   PlayState.instance.camGame.flash(0xFFFFFFFF, 0.5);
+ *   // }
+ */
+class TemplateSongEvent extends SongEvent
+{
+  public function new()
+  {
+    super('TemplateEvent');
+  }
+
+  override function handleEvent(data)
+  {
+    trace('TemplateEvent: ' + data.getString('message'));
+  }
+
+  override function getTitle()
+  {
+    return 'Template Event';
+  }
+
+  override function getEventSchema()
+  {
+    return [{name: 'message', title: 'Message', type: 'string', defaultValue: 'hello'}];
+  }
+}

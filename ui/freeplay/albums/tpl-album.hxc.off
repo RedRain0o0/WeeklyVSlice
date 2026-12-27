@@ -1,0 +1,22 @@
+import funkin.ui.freeplay.Album;
+
+/**
+ * WHAT THIS IS: A Freeplay album.
+ * RUNS: when Freeplay asks about the album. No song events here.
+ * Change what a function returns.
+ * This file is OFF. Rename it to remove ".off" from the end to turn it on.
+ *
+ * TRY IT: copy an example below into the class (inside its { } braces) and remove the // marks.
+ * If the class already has that function, add the lines to it instead of writing it twice.
+ *
+ *   // override function getAlbumName() {
+ *   //   return "My Album";
+ *   // }
+ */
+class TemplateAlbum extends Album
+{
+  public function new()
+  {
+    super('tpl-album');
+  }
+}

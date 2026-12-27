@@ -1,0 +1,15 @@
+{
+    "title": "Weekly",
+    "description": "V-Slice port of FNF Weekly",
+    "contributors": [
+        {
+            "name": "RedRain0o0",
+            "color": "#ff999b",
+            "roles": "Porter",
+            "url": "https://redrain0o0.dev"
+        }
+    ],
+    "api_version": "0.8.1",
+    "mod_version": "1.0.0",
+    "license": "MIT"
+}

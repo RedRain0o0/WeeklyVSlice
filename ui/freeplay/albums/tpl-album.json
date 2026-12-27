@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "name": "Template Album",
+  "artists": [
+    "YourName"
+  ],
+  "albumArtAsset": "ui/freeplay/albums/tpl-album",
+  "albumTitleAsset": "ui/freeplay/albums/tpl-album-text",
+  "albumTitleOffsets": [
+    0,
+    0
+  ]
+}

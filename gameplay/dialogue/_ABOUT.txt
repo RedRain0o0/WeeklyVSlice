@@ -1,0 +1,11 @@
+Dialogue positions (screen is 1280x720, offsets are [right, down])
+
+Speaker: offsets count from the CENTRE of the screen, where the picture would sit if centred.
+  left edge = 640 - (frame width / 2) + offsets[0]
+  top edge  = 360 - (frame height / 2) + offsets[1]
+Box: offsets count from the centre POINT of the screen.
+  left edge = 640 + offsets[0]
+  top edge  = 360 + offsets[1]
+Text: offsets count from the box's top-left corner.
+
+The template copies Psych Engine's right-side (Boyfriend) layout.

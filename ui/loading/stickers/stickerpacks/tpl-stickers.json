@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "name": "Template Stickers",
+  "artist": "YourName",
+  "stickers": [
+    "ui/loading/stickers/graphics/tpl/sticker-1",
+    "ui/loading/stickers/graphics/tpl/sticker-2"
+  ]
+}

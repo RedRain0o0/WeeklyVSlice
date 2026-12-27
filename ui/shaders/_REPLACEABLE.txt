@@ -1,0 +1,27 @@
+Base game files in this folder. Put a file here with the SAME name to replace it.
+Do not add a file unless you mean to replace it.
+
+AddColorShader.hxc
+BuildingEffectShader.hxc
+DarkenColorShader.hxc
+InvertColorShader.hxc
+MultiplyColorShader.hxc
+SubtractColorShader.hxc
+add-color.frag
+adjust-color.frag
+building.frag
+custom-blend.frag
+darken-color.frag
+gaussian-blur.frag
+grayscale.frag
+hsv.frag
+inverse-dots.frag
+invert-color.frag
+mosaic.frag
+multiply-color.frag
+pixel.frag
+puddle.frag
+rain.frag
+replace-color.frag
+subtract-color.frag
+wiggle.frag

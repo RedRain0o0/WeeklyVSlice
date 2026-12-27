@@ -1,0 +1,24 @@
+import flixel.addons.display.FlxRuntimeShader;
+
+// Use: sprite.shader = new TemplateShader();
+/**
+ * WHAT THIS IS: A shader: a visual effect for a sprite or camera.
+ * RUNS: only when your code uses it.
+ * The effect itself is in tpl-tint.frag.
+ * This file is OFF. Rename it to remove ".off" from the end to turn it on.
+ *
+ * TRY IT: copy an example below into the class (inside its { } braces) and remove the // marks.
+ * If the class already has that function, add the lines to it instead of writing it twice.
+ *
+ *   // // In a stage script:
+ *   // // var bf = getBoyfriend();
+ *   // // bf.shader = new TemplateShader();
+ */
+class TemplateShader extends FlxRuntimeShader
+{
+  public function new()
+  {
+    super(Assets.getText(Paths.frag('ui/shaders/tpl-tint')));
+    this.setFloat('amount', 1.0);
+  }
+}

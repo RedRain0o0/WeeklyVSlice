@@ -11,7 +11,7 @@ class YuukoCharacter extends SparrowCharacter
 
   override function onNoteHit(event:HitNoteScriptEvent)
   {
-    // Override the hit note animation for Mio.
+    // Override the hit note animation for Mio and Mai.
     switch (event.note.kind)
     {
       case "miosing":
@@ -19,23 +19,23 @@ class YuukoCharacter extends SparrowCharacter
         // this.isSinging(false);
         // this.dance(true);
 
-        if (event.note.noteData.getMustHitNote())
-        {
-          var bf:BaseCharacter = PlayState.instance.currentStage.getBoyfriend();
-          bf.anim?.curAnim?.name = 'idle';
-        }
+        // if (event.note.noteData.getMustHitNote())
+        // {
+        //   var bf:BaseCharacter = PlayState.instance.currentStage.getBoyfriend();
+        //   bf.anim?.curAnim?.name = 'idle';
+        // }
         return;
 
       case "maising":
         // holdTimer = 0;
         // this.isSinging(false);
         // this.dance(true);
-
-        //if (event.note.noteData.getMustHitNote())
-        //{
-        //  var bf:BaseCharacter = PlayState.instance.currentStage.getBoyfriend();
-        //  bf.anim?.curAnim?.name = 'idle';
-        //}
+ 
+        // if (event.note.noteData.getMustHitNote())
+        // {
+        //   var bf:BaseCharacter = PlayState.instance.currentStage.getBoyfriend();
+        //   bf.anim?.curAnim?.name = 'idle';
+        // }
         return;
     }
 

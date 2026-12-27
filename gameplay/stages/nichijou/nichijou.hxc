@@ -17,8 +17,7 @@ class NichijouStage extends Stage
     override function onCreate(event) {
         super.onCreate(event);
         var maichar:SparrowCharacter = new SparrowCharacter("mai");
-        maichar.loadSpritesheet();
-        maichar.loadAnimations();
+        maichar.onCreate(event);
         addCharacter(maichar, CharacterType.OTHER);
         var mai:BaseCharacter = getCharacter("mai");
         mai.x = 500;

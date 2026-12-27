@@ -1,0 +1,48 @@
+import funkin.play.character.SparrowCharacter;
+import funkin.play.character.CharacterType;
+import funkin.play.PlayState;
+
+class YuukoCharacter extends SparrowCharacter
+{
+  public function new()
+  {
+    super('yuuko');
+  }
+
+  override function onNoteHit(event:HitNoteScriptEvent)
+  {
+    // Override the hit note animation for Mio.
+    switch (event.note.kind)
+    {
+      case "miosing":
+        // holdTimer = 0;
+        // this.isSinging(false);
+        // this.dance(true);
+
+        if (event.note.noteData.getMustHitNote())
+        {
+          var bf:BaseCharacter = PlayState.instance.currentStage.getBoyfriend();
+          bf.anim?.curAnim?.name = 'idle';
+        }
+        return;
+    }
+
+    // Override the hit note animation for Mai.
+    switch (event.note.kind)
+    {
+      case "maising":
+        // holdTimer = 0;
+        // this.isSinging(false);
+        // this.dance(true);
+
+        if (event.note.noteData.getMustHitNote())
+        {
+          var bf:BaseCharacter = PlayState.instance.currentStage.getBoyfriend();
+          bf.anim?.curAnim?.name = 'idle';
+        }
+        return;
+    }
+
+    super.onNoteHit(event);
+  }
+}

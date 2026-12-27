@@ -1,0 +1,37 @@
+{
+ "version": "2.2.9",
+ "songName": "Motivation",
+ "artist": "Cloverderus",
+ "charter": "Cloverderus",
+ "offsets": { },
+ "playData": {
+  "difficulties": [
+   "normal"
+  ],
+  "characters": {
+   "player": "senpain",
+   "girlfriend": "mio",
+   "opponent": "yuuko",
+   "opponentVocals": [
+    "yuuko"
+   ],
+   "playerVocals": [
+    "senpain"
+   ]
+  },
+  "stage": "nichijou",
+  "noteStyle": "funkin",
+  "album": "volume1",
+  "stickerPack": "default",
+  "previewEnd": 0.000534334166273678
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.7",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 105,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

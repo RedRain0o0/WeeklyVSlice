@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "name": "ANIME",
+  "titleAsset": "ui/story-mode/levels/tweak9",
+  "visible": true,
+  "props": [],
+  "background": "#E8955A",
+  "songs": ["motivation"]
+}

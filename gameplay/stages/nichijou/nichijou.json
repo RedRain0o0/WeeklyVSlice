@@ -1,0 +1,71 @@
+{
+ "version": "1.0.2",
+ "name": "Nichijou",
+ "props": [
+  {
+   "assetPath": "nichibg",
+   "name": "bg",
+   "position": [-400, -520],
+   "scale": 1
+  },
+  {
+   "assetPath": "nichigradient",
+   "blend": "screen",
+   "name": "gradient",
+   "position": [-400, -520],
+   "scale": 1,
+   "zIndex": 301
+  },
+  {
+   "animations": [
+    {
+     "name": "idle",
+     "prefix": "idle"
+    },
+    {
+     "name": "left",
+     "offsets": [0, 1],
+     "prefix": "left"
+    },
+    {
+     "name": "up",
+     "offsets": [0, 5],
+     "prefix": "up"
+    },
+    {
+     "name": "down",
+     "offsets": [0, -1],
+     "prefix": "down"
+    },
+    {
+     "name": "right",
+     "prefix": "right"
+    }
+   ],
+   "assetPath": "mai",
+   "name": "Mai",
+   "position": [500, 262],
+   "scale": 1,
+   "startingAnimation": "idle",
+   "zIndex": 1
+  }
+ ],
+ "characters": {
+  "bf": {
+   "cameraOffsets": [-43, -87],
+   "position": [1210, 847],
+   "zIndex": 300
+  },
+  "dad": {
+   "cameraOffsets": [400, -15],
+   "position": [105, 619],
+   "zIndex": 200
+  },
+  "gf": {
+   "cameraOffsets": [-192, -135],
+   "position": [1045, 807],
+   "zIndex": 100
+  }
+ },
+ "cameraZoom": 0.75
+}

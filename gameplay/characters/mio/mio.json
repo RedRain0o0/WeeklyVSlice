@@ -1,0 +1,55 @@
+{
+ "version": "1.0.2",
+ "name": "Mio",
+ "assetPath": "mio",
+ "renderType": "sparrow",
+ "scale": 1,
+ "healthIcon": {
+  "flipX": false,
+  "id": "mio",
+  "isPixel": false,
+  "offsets": [0, 0],
+  "scale": 1,
+  "shouldBop": true
+ },
+ "offsets": [0, 0],
+ "cameraOffsets": [0, 0],
+ "isPixel": false,
+ "singTime": 4,
+ "animations": [
+  {
+   "name": "idle",
+   "prefix": "idle"
+  },
+  {
+   "name": "singLEFT",
+   "offsets": [11, -4],
+   "prefix": "left"
+  },
+  {
+   "name": "singDOWN",
+   "offsets": [1, -9],
+   "prefix": "down"
+  },
+  {
+   "name": "singUP",
+   "offsets": [0, 9],
+   "prefix": "up"
+  },
+  {
+   "name": "singRIGHT",
+   "offsets": [0, -3],
+   "prefix": "right"
+  }
+ ],
+ "startingAnimation": "idle",
+ "flipX": false,
+ "atlasSettings": {
+  "applyStageMatrix": false,
+  "cacheOnLoad": false,
+  "filterQuality": 1,
+  "postStageMatrixApply": false,
+  "swfMode": true,
+  "useRenderTexture": false
+ }
+}

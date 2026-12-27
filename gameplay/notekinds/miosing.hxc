@@ -1,0 +1,11 @@
+import funkin.play.notes.notekind.NoteKind;
+
+class MioSingNoteKind extends NoteKind
+{
+  public function new()
+  {
+    super('miosing', 'Mio Sing');
+
+    // NOTE: Implemented in mio.hxc and yuuko.hxc
+  }
+}

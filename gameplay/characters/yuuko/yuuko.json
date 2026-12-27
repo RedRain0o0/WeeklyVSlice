@@ -1,0 +1,55 @@
+{
+ "version": "1.0.2",
+ "name": "Yuuko",
+ "assetPath": "yuuko",
+ "renderType": "sparrow",
+ "scale": 1,
+ "healthIcon": {
+  "flipX": false,
+  "id": "yuuko",
+  "isPixel": false,
+  "offsets": [0, 0],
+  "scale": 1,
+  "shouldBop": true
+ },
+ "offsets": [160, 118],
+ "cameraOffsets": [-90, 0],
+ "isPixel": false,
+ "singTime": 4,
+ "animations": [
+  {
+   "name": "idle",
+   "prefix": "idle"
+  },
+  {
+   "name": "singLEFT",
+   "offsets": [66, -17],
+   "prefix": "left"
+  },
+  {
+   "name": "singDOWN",
+   "offsets": [-4, -71],
+   "prefix": "down"
+  },
+  {
+   "name": "singUP",
+   "offsets": [16, 14],
+   "prefix": "up"
+  },
+  {
+   "name": "singRIGHT",
+   "offsets": [-2, -23],
+   "prefix": "right"
+  }
+ ],
+ "startingAnimation": "idle",
+ "flipX": false,
+ "atlasSettings": {
+  "applyStageMatrix": false,
+  "cacheOnLoad": false,
+  "filterQuality": 1,
+  "postStageMatrixApply": false,
+  "swfMode": true,
+  "useRenderTexture": false
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "version": "1.0.2",
+ "name": "Senpai Nichijou",
+ "assetPath": "senpain",
+ "renderType": "sparrow",
+ "scale": 1,
+ "healthIcon": {
+  "flipX": false,
+  "id": "senpain",
+  "isPixel": false,
+  "offsets": [0, 0],
+  "scale": 1,
+  "shouldBop": true
+ },
+ "offsets": [100, 10],
+ "cameraOffsets": [0, 0],
+ "isPixel": false,
+ "singTime": 6.1,
+ "animations": [
+  {
+   "name": "idle",
+   "prefix": "idle"
+  },
+  {
+   "name": "singLEFT",
+   "offsets": [1, -24],
+   "prefix": "left"
+  },
+  {
+   "name": "singDOWN",
+   "offsets": [1, -77],
+   "prefix": "down"
+  },
+  {
+   "name": "singUP",
+   "offsets": [-20, 36],
+   "prefix": "up"
+  },
+  {
+   "name": "singRIGHT",
+   "offsets": [-30, -10],
+   "prefix": "right"
+  }
+ ],
+ "startingAnimation": "idle",
+ "flipX": true,
+ "atlasSettings": {
+  "applyStageMatrix": false,
+  "cacheOnLoad": false,
+  "filterQuality": 1,
+  "postStageMatrixApply": false,
+  "swfMode": true,
+  "useRenderTexture": false
+ }
+}

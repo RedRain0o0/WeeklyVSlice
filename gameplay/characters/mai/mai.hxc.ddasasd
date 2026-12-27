@@ -1,0 +1,30 @@
+import flixel.math.FlxAngle;
+import funkin.play.PlayState;
+import funkin.play.stage.Stage;
+import funkin.play.stage.StageProp;
+import funkin.graphics.shaders.DropShadowShader;
+import funkin.play.character.CharacterType;
+import openfl.display.BitmapData;
+import flixel.graphics.FlxGraphic;
+import funkin.assets.Paths as NewPaths;
+
+class MaiProp extends StageProp
+{
+  public function new()
+  {
+    super('Mai');
+  }
+
+  override function onNoteHit(event:HitNoteScriptEvent)
+  {
+    // Override the hit note animation.
+    switch (event.note.kind)
+    {
+      case "maising":
+        this.getNamedProp('Mai').playAnimation(event.note.noteData.getDirection());
+        return;
+    }
+
+    super.onNoteHit(event);
+  }
+}

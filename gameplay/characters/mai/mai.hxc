@@ -17,6 +17,7 @@ class MaiCharacter extends SparrowCharacter
       case "maising":
         PlayState.instance.currentStage.getCharacter('mai').playSingAnimation(event.note.noteData.getDirection(), false);
         PlayState.instance.currentStage.getCharacter('mai').holdTimer = 0;
+        trace(PlayState.instance.currentStage.getCharacter('mio'));
         event.stopPropagation();
         // sustain currently isn't working
 

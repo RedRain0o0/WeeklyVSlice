@@ -15,39 +15,6 @@
    "position": [-400, -520],
    "scale": 1,
    "zIndex": 301
-  },
-  {
-   "animations": [
-    {
-     "name": "idle",
-     "prefix": "idle"
-    },
-    {
-     "name": "left",
-     "offsets": [0, 1],
-     "prefix": "left"
-    },
-    {
-     "name": "up",
-     "offsets": [0, 5],
-     "prefix": "up"
-    },
-    {
-     "name": "down",
-     "offsets": [0, -1],
-     "prefix": "down"
-    },
-    {
-     "name": "right",
-     "prefix": "right"
-    }
-   ],
-   "assetPath": "mai",
-   "name": "Mai",
-   "position": [500, 262],
-   "scale": 1,
-   "startingAnimation": "idle",
-   "zIndex": 1
   }
  ],
  "characters": {

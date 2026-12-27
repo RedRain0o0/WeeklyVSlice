@@ -1,0 +1,47 @@
+import funkin.play.stage.Stage;
+import funkin.play.stage.StageProp;
+import funkin.play.character.SparrowCharacter;
+import funkin.play.character.CharacterType;
+import funkin.play.character.BaseCharacter;
+import funkin.data.character.CharacterRenderType;
+import funkin.modding.module.Module;
+import funkin.play.PlayState;
+
+class NichijouStage extends Stage
+{
+    public function new()
+    {
+        super("nichijou");
+    }
+
+    override function onCreate(event) {
+        super.onCreate(event);
+        var maichar:SparrowCharacter = new SparrowCharacter("mai");
+        maichar.loadSpritesheet();
+        maichar.loadAnimations();
+        addCharacter(maichar, CharacterType.OTHER);
+        var mai:BaseCharacter = getCharacter("mai");
+        trace(mai.characterName);
+        mai.x = 500;
+        mai.y = 262;
+        mai.zIndex = 1;
+    }
+
+    override function onNoteHit(event:HitNoteScriptEvent)
+    {
+        // Override the hit note animation.
+        switch (event.note.kind)
+        {
+        case "maising":
+            //var mai:Bopper = getNamedProp("Mai");
+            //trace(event.note.noteData.getDirectionName());
+            //getNamedProp("Mai").forceAnimationForDuration('left', 0);
+            //mai.playAnimation('left'); //event.note.noteData.getDirection()
+            //mai.holdTimer = 0;
+            //event.stopPropagation();
+            return;
+        }
+
+        super.onNoteHit(event);
+    }
+}

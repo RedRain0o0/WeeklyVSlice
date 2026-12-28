@@ -31,9 +31,8 @@ class NichijouStage extends Stage
     switch (event.note.kind)
     {
       case "maising":
-        PlayState.instance.currentStage.getCharacter('mai').playSingAnimation(event.note.noteData.getDirection(), false);
-        PlayState.instance.currentStage.getCharacter('mai').holdTimer = 0;
-        event.stopPropagation();
+        getCharacter('mai').playSingAnimation(event.note.noteData.getDirection(), false);
+        getCharacter('mai').holdTimer = 0;
         // sustain currently isn't working
 
         return;

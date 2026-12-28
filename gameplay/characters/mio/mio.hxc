@@ -17,7 +17,6 @@ class MioCharacter extends SparrowCharacter
       case "miosing":
         PlayState.instance.currentStage.getGirlfriend().playSingAnimation(event.note.noteData.getDirection(), false);
         PlayState.instance.currentStage.getGirlfriend().holdTimer = 0;
-        event.stopPropagation();
         // sustain currently isn't working
 
         return;

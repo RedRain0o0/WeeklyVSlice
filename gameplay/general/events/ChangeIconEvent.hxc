@@ -1,0 +1,93 @@
+import haxe.ds.StringMap;
+import funkin.play.event.SongEvent;
+import funkin.data.character.CharacterDataParser;
+import funkin.data.character.CharacterData;
+//import funkin.data.character.CharacterData.HealthIconData;
+import funkin.play.PlayState;
+
+// Appears in the Chart Editor event list.
+/**
+ * WHAT THIS IS: A song event: an action you place on the Chart Editor timeline.
+ * RUNS: handleEvent() runs when the song reaches it.
+ * getEventSchema() builds the boxes you fill in; read them with data.getString("name").
+ * This file is ON.
+ *
+ * TRY IT: copy an example below into the class (inside its { } braces) and remove the // marks.
+ * If the class already has that function, add the lines to it instead of writing it twice.
+ *
+ *   // override function handleEvent(data) {
+ *   //   PlayState.instance.camGame.flash(0xFFFFFFFF, 0.5);
+ *   // }
+ */
+class ChangeIconEvent extends SongEvent
+{
+  public function new()
+  {
+    super('ChangeIconEvent');
+  }
+
+  override function handleEvent(data) {
+    if (PlayState.instance == null) return;
+
+    var slot = data.getString('slot');
+    var character = data.getString('character');
+
+    if (slot == null || character == null || character == '') return;
+
+    var bop:bool = data.getBool('bop');
+    if (bop == null) bop = true;
+
+    var charData:CharacterData = CharacterDataParser.fetchCharacterData(character);
+
+    if (charData == null || charData.healthIcon == null) return;
+
+    var iconData:HealthIconData = {
+			id: charData.healthIcon.id,
+			shouldBop: bop,
+			scale: charData.healthIcon.scale,
+			flipX: charData.healthIcon.flipx,
+			isPixel: charData.healthIcon.isPixel,
+			offsets: charData.healthIcon.offsets
+		};
+
+    switch (slot) {
+      case 'PLAYER':
+        if (PlayState.instance.iconP1 == null) return;
+        PlayState.instance.iconP1.configure(iconData);
+        PlayState.instance.iconP1.flipX = !PlayState.instance.iconP1.flipX;
+      
+      case 'OPPONENT':
+        if (PlayState.instance.iconP2 == null) return;
+        PlayState.instance.iconP2.configure(iconData);
+    }
+  }
+
+  override function getTitle()
+  {
+    return 'Change Icon Event';
+  }
+
+  function generateCharList() {
+		var charIDs:Array<String> = CharacterDataParser.listCharacterIds();
+		var charMap:StringMap<String, String> = new StringMap();
+
+		for (charID in charIDs)
+		{
+			var charData:CharacterData = CharacterDataParser.fetchCharacterData(charID);
+			if (charData == null) continue;
+
+			charMap.set(charData.name, charID);
+		}
+
+		return charMap;
+	}
+
+  override function getEventSchema()
+  {
+    return [
+      {name: 'character', title: 'Character', type: 'enum', defaultValue: 'bf', keys: generateCharList()},
+      {name: 'slot', title: 'Slot', type: 'enum', defaultValue: 'PLAYER', keys: ['Player' => 'PLAYER', 'Opponent' => 'OPPONENT']},
+      {name: 'bop', title: 'Bop', type: 'bool', defaultValue: true}
+    ];
+  }
+}

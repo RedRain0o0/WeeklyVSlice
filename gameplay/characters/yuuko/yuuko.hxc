@@ -2,18 +2,20 @@ import funkin.play.character.SparrowCharacter;
 import funkin.play.character.CharacterType;
 import funkin.play.PlayState;
 
-class YuukoCharacter extends SparrowCharacter
-{
-  public function new()
-  {
+class YuukoCharacter extends SparrowCharacter {
+  public function new() {
     super('yuuko');
   }
 
-  override function onNoteHit(event:HitNoteScriptEvent)
-  {
-    // Override the hit note animation for Mio and Mai.
-    switch (event.note.kind)
-    {
+  override function onUpdate(event:UpdateScriptEvent) {
+    //trace(event);
+    super.onUpdate(event);
+  }
+
+  override function onNoteHit(event:HitNoteScriptEvent) {
+    // Do not sing over Mai or Mio
+    trace(event);
+    switch (event.note.kind) {
       case "miosing":
         return;
 
@@ -23,6 +25,5 @@ class YuukoCharacter extends SparrowCharacter
       case _:
         super.onNoteHit(event);
     }
-    trace("TEST");
   }
 }

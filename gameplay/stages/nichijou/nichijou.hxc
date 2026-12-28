@@ -9,33 +9,31 @@ import funkin.play.PlayState;
 
 class NichijouStage extends Stage
 {
-    public function new()
-    {
-        super("nichijou");
-    }
+  public function new() {
+    super("nichijou");
+  }
 
-    override function onCreate(event) {
-        super.onCreate(event);
-        var maichar:SparrowCharacter = new SparrowCharacter("mai");
-        maichar.onCreate(event);
-        addCharacter(maichar, CharacterType.OTHER);
-        var mai:BaseCharacter = getCharacter("mai");
-        mai.x = 500;
-        mai.y = 262;
-        mai.zIndex = 1;
-    }
+  override function onCreate(event) {
+    super.onCreate(event);
+    var maichar:SparrowCharacter = new SparrowCharacter("mai");
+    maichar.onCreate(event);
+    addCharacter(maichar, CharacterType.OTHER);
+    var mai:BaseCharacter = getCharacter("mai");
+    mai.x = 500;
+    mai.y = 262;
+    mai.zIndex = 1;
+  }
 
-    override function onNoteHit(event:HitNoteScriptEvent)
-    {
+  override function onNoteHit(event:HitNoteScriptEvent) {
     // Override the hit note animation.
     switch (event.note.kind)
     {
       case "maising":
         getCharacter('mai').playSingAnimation(event.note.noteData.getDirection(), false);
         getCharacter('mai').holdTimer = 0;
-        // sustain currently isn't working
+      // sustain currently isn't working
 
-        return;
+      return;
     }
 
     super.onNoteHit(event);

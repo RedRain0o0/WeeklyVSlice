@@ -103,6 +103,15 @@
    "_layer": "Oh, MioMai"
   },
   {
+   "t": 73428.5714285714,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "mio",
+    "slot": "OPPONENT"
+   }
+  },
+  {
    "t": 77571.4285714286,
    "e": "FocusCamera",
    "v": {
@@ -114,6 +123,15 @@
    "_layer": "Oh, MioMai"
   },
   {
+   "t": 78000,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "mai",
+    "slot": "OPPONENT"
+   }
+  },
+  {
    "t": 82285.7142857143,
    "e": "FocusCamera",
    "v": {
@@ -121,10 +139,33 @@
    }
   },
   {
+   "t": 86857.1428571429,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "mai",
+    "slot": "OPPONENT"
+   }
+  },
+  {
    "t": 91428.5714285714,
    "e": "FocusCamera",
    "v": {
-    "char": 1
+    "char": 1,
+    "duration": 4,
+    "ease": "CLASSIC",
+    "easeDir": "In",
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "t": 91428.5714285714,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "yuuko",
+    "slot": "OPPONENT"
    }
   },
   {
@@ -132,6 +173,15 @@
    "e": "FocusCamera",
    "v": {
     "char": 0
+   }
+  },
+  {
+   "t": 105142.857142857,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "mai",
+    "slot": "OPPONENT"
    }
   },
   {
@@ -143,6 +193,15 @@
    }
   },
   {
+   "t": 109904.761904762,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "yuuko",
+    "slot": "OPPONENT"
+   }
+  },
+  {
    "t": 118857.142857143,
    "e": "FocusCamera",
    "v": {
@@ -151,11 +210,38 @@
    }
   },
   {
+   "t": 123333.333333333,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "mio",
+    "slot": "OPPONENT"
+   }
+  },
+  {
+   "t": 126190.476190476,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "mai",
+    "slot": "OPPONENT"
+   }
+  },
+  {
    "t": 128000,
    "e": "FocusCamera",
    "v": {
     "char": 1,
     "duration": 4
+   }
+  },
+  {
+   "t": 128285.714285714,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "yuuko",
+    "slot": "OPPONENT"
    }
   },
   {
@@ -198,10 +284,21 @@
    "v": {
     "char": -1,
     "duration": 4,
+    "ease": "CLASSIC",
+    "easeDir": "In",
     "x": 830,
     "y": 395
    },
    "_layer": "Oh, MioMai"
+  },
+  {
+   "t": 146571.428571429,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "mai",
+    "slot": "OPPONENT"
+   }
   },
   {
    "t": 150857.142857143,
@@ -215,6 +312,15 @@
    "_layer": "Oh, MioMai"
   },
   {
+   "t": 151142.857142857,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "mio",
+    "slot": "OPPONENT"
+   }
+  },
+  {
    "t": 155428.571428571,
    "e": "FocusCamera",
    "v": {
@@ -222,10 +328,28 @@
    }
   },
   {
+   "t": 160000,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "mai",
+    "slot": "OPPONENT"
+   }
+  },
+  {
    "t": 164571.428571429,
    "e": "FocusCamera",
    "v": {
     "char": 1
+   }
+  },
+  {
+   "t": 164714.285714286,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "yuuko",
+    "slot": "OPPONENT"
    }
   },
   {
@@ -237,11 +361,31 @@
    }
   },
   {
+   "t": 178285.714285714,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "mai",
+    "slot": "OPPONENT"
+   }
+  },
+  {
+   "t": 180571.428571429,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "mio",
+    "slot": "OPPONENT"
+   }
+  },
+  {
    "t": 182857.142857143,
    "e": "FocusCamera",
    "v": {
     "char": -1,
     "duration": 4,
+    "ease": "CLASSIC",
+    "easeDir": "In",
     "x": 850,
     "y": 380
    },
@@ -258,6 +402,15 @@
     "widescreenScaleX": 0,
     "widescreenScaleY": 0,
     "zoom": 0.85
+   }
+  },
+  {
+   "t": 182857.142857143,
+   "e": "ChangeIconEvent",
+   "v": {
+    "bop": true,
+    "character": "yuuko",
+    "slot": "OPPONENT"
    }
   }
  ],
@@ -1600,6 +1753,11 @@
     "k": "maising"
    },
    {
+    "t": 74000,
+    "d": 7,
+    "k": "maising"
+   },
+   {
     "t": 74285.7142857143,
     "d": 5,
     "l": 1000,
@@ -1844,7 +2002,8 @@
    {
     "t": 86857.1428571429,
     "d": 7,
-    "l": 285.714285714286
+    "l": 285.714285714286,
+    "k": "maising"
    },
    {
     "t": 87142.8571428571,
@@ -1853,7 +2012,8 @@
    {
     "t": 87285.7142857143,
     "d": 4,
-    "l": 285.714285714286
+    "l": 285.714285714286,
+    "k": "maising"
    },
    {
     "t": 87285.7142857143,
@@ -1870,7 +2030,8 @@
    {
     "t": 87714.2857142857,
     "d": 5,
-    "l": 142.857142857143
+    "l": 142.857142857143,
+    "k": "maising"
    },
    {
     "t": 87714.2857142857,
@@ -1880,7 +2041,8 @@
    {
     "t": 88000,
     "d": 7,
-    "l": 285.714285714286
+    "l": 285.714285714286,
+    "k": "maising"
    },
    {
     "t": 88285.7142857143,
@@ -1889,7 +2051,8 @@
    {
     "t": 88428.5714285714,
     "d": 5,
-    "l": 285.714285714286
+    "l": 285.714285714286,
+    "k": "maising"
    },
    {
     "t": 88428.5714285714,
@@ -1907,7 +2070,8 @@
    {
     "t": 88857.1428571429,
     "d": 4,
-    "l": 142.857142857143
+    "l": 142.857142857143,
+    "k": "maising"
    },
    {
     "t": 88857.1428571429,
@@ -1920,7 +2084,8 @@
    {
     "t": 89142.8571428571,
     "d": 7,
-    "l": 428.571428571429
+    "l": 428.571428571429,
+    "k": "maising"
    },
    {
     "t": 89142.8571428571,
@@ -1938,7 +2103,8 @@
    {
     "t": 89714.2857142857,
     "d": 6,
-    "l": 428.571428571429
+    "l": 428.571428571429,
+    "k": "maising"
    },
    {
     "t": 90000,
@@ -1948,7 +2114,8 @@
    {
     "t": 90285.7142857143,
     "d": 5,
-    "l": 1000
+    "l": 1000,
+    "k": "maising"
    },
    {
     "t": 90285.7142857143,

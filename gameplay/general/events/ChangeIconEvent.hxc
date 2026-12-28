@@ -86,7 +86,7 @@ class ChangeIconEvent extends SongEvent
   {
     return [
       {name: 'character', title: 'Character', type: 'enum', defaultValue: 'bf', keys: generateCharList()},
-      {name: 'slot', title: 'Slot', type: 'enum', defaultValue: 'PLAYER', keys: ['Player' => 'PLAYER', 'Opponent' => 'OPPONENT']},
+      {name: 'slot', title: 'Slot', type: 'enum', defaultValue: 'OPPONENT', keys: ['Player' => 'PLAYER', 'Opponent' => 'OPPONENT']},
       {name: 'bop', title: 'Bop', type: 'bool', defaultValue: true}
     ];
   }

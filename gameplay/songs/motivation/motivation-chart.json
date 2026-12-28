@@ -5,17 +5,20 @@
  },
  "events": [
   {
-   "t": 142.857142857143,
+   "t": 0,
    "e": "FocusCamera",
    "v": {
-    "char": 1
+    "char": 1,
+    "duration": 4
    }
   },
   {
-   "t": 9285.71428571429,
+   "t": 9142.85714285714,
    "e": "FocusCamera",
    "v": {
-    "char": 0
+    "char": 0,
+    "duration": 4,
+    "ease": "CLASSIC"
    }
   },
   {
@@ -47,30 +50,68 @@
    }
   },
   {
-   "t": 50857.1428571429,
-   "e": "FocusCamera",
-   "v": {
-    "char": 1
-   }
-  },
-  {
-   "t": 59714.2857142857,
-   "e": "FocusCamera",
-   "v": {
-    "char": 0
-   }
-  },
-  {
-   "t": 73142.8571428571,
+   "t": 50285.7142857143,
    "e": "FocusCamera",
    "v": {
     "char": 1,
+    "duration": 4
+   }
+  },
+  {
+   "t": 59285.7142857143,
+   "e": "FocusCamera",
+   "v": {
+    "char": -1,
+    "duration": 4,
+    "x": 850,
+    "y": 380
+   },
+   "_layer": "Oh, MioMai"
+  },
+  {
+   "t": 64000,
+   "e": "FocusCamera",
+   "v": {
+    "char": 0,
     "duration": 4,
     "ease": "CLASSIC",
     "easeDir": "In",
     "x": 0,
     "y": 0
    }
+  },
+  {
+   "t": 68428.5714285714,
+   "e": "FocusCamera",
+   "v": {
+    "char": -1,
+    "duration": 4,
+    "x": 850,
+    "y": 380
+   },
+   "_layer": "Oh, MioMai"
+  },
+  {
+   "t": 73142.8571428571,
+   "e": "FocusCamera",
+   "v": {
+    "char": -1,
+    "duration": 4,
+    "x": 830,
+    "y": 395
+   },
+   "_layer": "Oh, MioMai"
+  },
+  {
+   "t": 77571.4285714286,
+   "e": "FocusCamera",
+   "v": {
+    "char": -1,
+    "duration": 4,
+    "x": 930,
+    "y": 385
+   },
+   "_layer": "Oh, MioMai"
   },
   {
    "t": 82285.7142857143,
@@ -94,39 +135,84 @@
    }
   },
   {
-   "t": 110000,
+   "t": 109857.142857143,
    "e": "FocusCamera",
    "v": {
-    "char": 1
+    "char": 1,
+    "duration": 4
    }
   },
   {
-   "t": 119142.857142857,
+   "t": 118857.142857143,
    "e": "FocusCamera",
    "v": {
-    "char": 0
+    "char": 0,
+    "duration": 4
    }
   },
   {
-   "t": 128571.428571429,
+   "t": 128000,
    "e": "FocusCamera",
    "v": {
-    "char": 1
+    "char": 1,
+    "duration": 4
    }
   },
   {
-   "t": 132857.142857143,
+   "t": 132428.571428571,
    "e": "FocusCamera",
    "v": {
-    "char": 0
+    "char": -1,
+    "duration": 4,
+    "x": 850,
+    "y": 380
+   },
+   "_layer": "Oh, MioMai"
+  },
+  {
+   "t": 137142.857142857,
+   "e": "FocusCamera",
+   "v": {
+    "char": 0,
+    "duration": 4,
+    "ease": "CLASSIC",
+    "easeDir": "In",
+    "x": 0,
+    "y": 0
    }
   },
   {
-   "t": 142000,
+   "t": 141714.285714286,
    "e": "FocusCamera",
    "v": {
-    "char": 1
-   }
+    "char": -1,
+    "duration": 4,
+    "x": 850,
+    "y": 380
+   },
+   "_layer": "Oh, MioMai"
+  },
+  {
+   "t": 146285.714285714,
+   "e": "FocusCamera",
+   "v": {
+    "char": -1,
+    "duration": 4,
+    "x": 830,
+    "y": 395
+   },
+   "_layer": "Oh, MioMai"
+  },
+  {
+   "t": 150857.142857143,
+   "e": "FocusCamera",
+   "v": {
+    "char": -1,
+    "duration": 4,
+    "x": 930,
+    "y": 385
+   },
+   "_layer": "Oh, MioMai"
   },
   {
    "t": 155428.571428571,
@@ -143,10 +229,35 @@
    }
   },
   {
-   "t": 173857.142857143,
+   "t": 173714.285714286,
    "e": "FocusCamera",
    "v": {
-    "char": 0
+    "char": 0,
+    "duration": 4
+   }
+  },
+  {
+   "t": 182857.142857143,
+   "e": "FocusCamera",
+   "v": {
+    "char": -1,
+    "duration": 4,
+    "x": 850,
+    "y": 380
+   },
+   "_layer": "Oh, MioMai"
+  },
+  {
+   "t": 182857.142857143,
+   "e": "ZoomCamera",
+   "v": {
+    "duration": 14,
+    "ease": "quad",
+    "easeDir": "Out",
+    "mode": "stage",
+    "widescreenScaleX": 0,
+    "widescreenScaleY": 0,
+    "zoom": 0.85
    }
   }
  ],

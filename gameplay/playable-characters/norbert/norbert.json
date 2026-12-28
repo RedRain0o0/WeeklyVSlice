@@ -26,7 +26,7 @@
       "transitionDelay": 0.45
     },
     "text1": "Friends and Fellas",
-    "text2": "Buds and Bluds",
+    "text2": "Selemat Malam",
     "text3": "His name is Conan",
     "useAnimatePosition": true,
     "animations": [
@@ -79,9 +79,9 @@
   },
   "charSelect": {
     "position": 5,
-    "assetPath": "ui/character-select/characters/bf",
+    "assetPath": "ui/character-select/characters/norbert",
     "gf": {
-      "assetPath": "ui/character-select/characters/gf",
+      "assetPath": "ui/character-select/characters/hakase",
       "visualizer": false
     }
   },

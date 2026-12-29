@@ -1,0 +1,112 @@
+import haxe.ds.StringMap;
+import flixel.tweens.FlxTween;
+import flixel.tweens.FlxEase;
+import funkin.play.event.SongEvent;
+import funkin.data.character.CharacterDataParser;
+import funkin.data.character.CharacterData;
+import funkin.play.PlayState;
+import funkin.data.event.SongEventSchema.SongEventFieldType;
+import funkin.Conductor;
+
+class FadeIconEvent extends SongEvent {
+  static final DEFAULT_DURATION:Float = 4.0;
+  static final DEFAULT_CAMERA_EASE:String = 'linear';
+  static final DEFAULT_OPACITY:Float = 0.5;
+
+  public var iconTween:Null<FlxTween>;
+
+  public function new()
+  {
+    super('FadeIconEvent');
+  }
+
+  override function handleEvent(data) {
+    if (PlayState.instance == null || PlayState.instance.currentStage == null) return;
+    if (PlayState.instance.isMinimalMode) return;
+
+    var duration:Null<Float> = data.getFloat('duration');
+    if (duration == null) duration = DEFAULT_DURATION;
+    var ease:Null<String> = data.getString('ease');
+    if (ease == null) ease = DEFAULT_CAMERA_EASE;
+    var opacity:Null<Float> = data.getFloat('target');
+    if (opacity == null) opacity = DEFAULT_OPACITY;
+    var easeDir:String = data.getString('easeDir') ?? SongEvent.DEFAULT_EASE_DIR;
+    if (SongEvent.EASE_TYPE_DIR_REGEX.match(ease) || ease == 'linear') easeDir = '';
+
+    if (duration == 0.0) ease = 'INSTANT';
+
+    var slot = data.getString('slot');
+    if (slot == null) slot = 'OPPONENT';
+
+    var icon;
+    switch (slot) {
+      case 'PLAYER':
+        if (PlayState.instance.iconP1 == null) return;
+        icon = PlayState.instance.iconP1;
+      
+      case 'OPPONENT':
+        if (PlayState.instance.iconP2 == null) return;
+        icon = PlayState.instance.iconP2;
+    }
+
+    if (icon == null) return;
+
+    switch (ease) {
+      case 'INSTANT': // Instant ease. Duration is automatically 0.
+        icon.alpha = opacity;
+      default:
+        var durSeconds = (Conductor.instance.stepLengthMs * duration / Constants.MS_PER_SEC) / PlayState.instance.playbackRate;
+        var easeFunctionName = '$ease$easeDir';
+        var easeFunction:Null<Float->Float> = Reflect.field(FlxEase, easeFunctionName);
+        if (easeFunction == null)
+        {
+          trace('Invalid ease function: $easeFunctionName');
+          return;
+        }
+        iconTween = FlxTween.num(icon.alpha, opacity, durSeconds, {
+          ease: easeFunction,
+          onUpdate: function(value) {
+            icon.alpha = value.value;
+          },
+          onComplete: function(_) {
+            icon.alpha = opacity;
+          }
+        });
+    }
+  }
+
+  override function getTitle() {
+    return 'Fade Icon Event';
+  }
+
+  override function getEventSchema() {
+    return [
+      {name: 'slot', title: 'Slot', type: 'enum', defaultValue: 'OPPONENT', keys: ['Player' => 'PLAYER', 'Opponent' => 'OPPONENT']},
+      {name: 'target', title: 'Target Opacity', type: 'float', defaultValue: 0.5},
+      {name: 'duration', title: 'Duration', defaultValue: 0.0, min: 0, step: 0.5, type: SongEventFieldType.FLOAT, units: 'steps'},
+      {
+        name: 'ease',
+        title: 'Easing Type',
+        defaultValue: DEFAULT_CAMERA_EASE,
+        type: SongEventFieldType.ENUM,
+        keys: [
+          'Linear' => 'linear',
+          'Instant (Ignores duration)' => 'INSTANT',
+          'Sine' => 'sine',
+          'Quad' => 'quad',
+          'Cube' => 'cube',
+          'Quart' => 'quart',
+          'Quint' => 'quint',
+          'Expo' => 'expo',
+          'Smooth Step' => 'smoothStep',
+          'Smoother Step' => 'smootherStep',
+          'Elastic' => 'elastic',
+          'Back' => 'back',
+          'Bounce' => 'bounce',
+          'Circ ' => 'circ',
+        ]
+      },
+      {name: 'easeDir', title: 'Easing Direction', defaultValue: SongEvent.DEFAULT_EASE_DIR, type: SongEventFieldType.ENUM, keys: ['In' => 'In', 'Out' => 'Out', 'In/Out' => 'InOut']}
+    ];
+  }
+}

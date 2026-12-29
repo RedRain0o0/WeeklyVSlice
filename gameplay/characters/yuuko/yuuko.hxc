@@ -29,7 +29,6 @@ class YuukoCharacter extends SparrowCharacter {
       holdTimerSpecial = 0;
 
       var currentAnimation:String = getCurrentAnimation();
-      trace(currentAnimation);
       //if (currentAnimation.endsWith(Constants.ANIMATION_HOLD_SUFFIX)) currentAnimation = currentAnimation.substring(0, currentAnimation.length - Constants.ANIMATION_HOLD_SUFFIX.length);
 
       var endAnimation:String = currentAnimation + Constants.ANIMATION_END_SUFFIX;

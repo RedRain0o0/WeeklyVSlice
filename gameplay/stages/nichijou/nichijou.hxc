@@ -53,6 +53,5 @@ class NichijouStage extends Stage {
         super.onNoteHit(event);
         return;
     }
-
   }
 }

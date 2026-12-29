@@ -1,0 +1,20 @@
+import funkin.assets.Paths as NewPaths;
+import funkin.play.PlayState;
+import funkin.play.cutscene.CutsceneQueue;
+import funkin.play.cutscene.type.CutsceneType;
+import funkin.play.song.Song;
+
+class HaystackSong extends Song {
+  public function new() {
+    super('haystack');
+  }
+
+  public function onSongLoaded(event:SongLoadScriptEvent):Void {
+    PlayState.instance.iconP2.alpha = 0.0;
+    PlayState.instance.currentStage.getOpponent().alpha = 0.0;
+  };
+
+  public function onGameOver(event:ScriptEvent):Void {
+    // Gameover Video
+  };
+}

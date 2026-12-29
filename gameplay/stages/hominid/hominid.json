@@ -1,0 +1,91 @@
+{
+ "version": "1.0.2",
+ "name": "Hominid",
+ "props": [
+  {
+   "assetPath": "sky",
+   "name": "Sky",
+   "position": [0, -300],
+   "scale": 1.75,
+   "scroll": [0.5, 0.5]
+  },
+  {
+   "assetPath": "distand_buildings",
+   "name": "DistandBuildings",
+   "position": [100, -350],
+   "scale": 1.75,
+   "scroll": [0.8, 0.8],
+   "zIndex": 1
+  },
+  {
+   "assetPath": "side_building_1",
+   "name": "SideBuilding1",
+   "position": [-500, -250],
+   "scale": 1.75,
+   "scroll": [0.9, 0.9],
+   "zIndex": 3
+  },
+  {
+   "assetPath": "side_building_2",
+   "name": "SideBuilding2",
+   "position": [1500, -250],
+   "scale": 1.75,
+   "scroll": [0.9, 0.9],
+   "zIndex": 4
+  },
+  {
+   "assetPath": "rooftop",
+   "name": "Rooftop",
+   "position": [50, 700],
+   "scale": 1.75,
+   "zIndex": 5
+  },
+  {
+   "animations": [
+    {
+     "frameIndices": [0, 1, 2, 3],
+     "looped": true,
+     "name": "helicopter_tweak",
+     "prefix": "helicopter_tweak"
+    },
+    {
+     "frameIndices": [0, 1, 2, 3],
+     "looped": true,
+     "name": "helicopter_funny",
+     "prefix": "helicopter_funny"
+    },
+    {
+     "frameIndices": [0, 1, 2, 3],
+     "looped": true,
+     "name": "helicopter_badguy",
+     "prefix": "helicopter_badguy"
+    }
+   ],
+   "assetPath": "helicopters",
+   "name": "Helicopters",
+   "position": [-725, -100],
+   "scale": 1,
+   "scroll": [0.85, 0.85],
+   "startingAnimation": "helicopter_tweak",
+   "zIndex": 2
+  }
+ ],
+ "characters": {
+  "bf": {
+   "cameraOffsets": [0, -50],
+   "position": [770, 60],
+   "zIndex": 300
+  },
+  "dad": {
+   "cameraOffsets": [0, -90],
+   "position": [100, 120],
+   "zIndex": 200
+  },
+  "gf": {
+   "cameraOffsets": [0, 0],
+   "position": [400, 130],
+   "zIndex": 100
+  }
+ },
+ "cameraZoom": 0.6
+}

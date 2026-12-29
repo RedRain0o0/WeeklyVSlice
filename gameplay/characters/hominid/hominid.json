@@ -1,0 +1,55 @@
+{
+ "version": "1.0.2",
+ "name": "Hominid",
+ "assetPath": "hominid",
+ "renderType": "sparrow",
+ "scale": 1,
+ "healthIcon": {
+  "flipX": false,
+  "id": "hominid",
+  "isPixel": false,
+  "offsets": [0, 0],
+  "scale": 1,
+  "shouldBop": true
+ },
+ "offsets": [100, 160],
+ "cameraOffsets": [20, 90],
+ "isPixel": false,
+ "singTime": 4,
+ "animations": [
+  {
+   "name": "idle",
+   "prefix": "idle"
+  },
+  {
+   "name": "singLEFT",
+   "offsets": [91, -100],
+   "prefix": "left"
+  },
+  {
+   "name": "singDOWN",
+   "offsets": [47, -61],
+   "prefix": "down"
+  },
+  {
+   "name": "singUP",
+   "offsets": [83, 94],
+   "prefix": "up"
+  },
+  {
+   "name": "singRIGHT",
+   "offsets": [-15, -22],
+   "prefix": "right"
+  }
+ ],
+ "startingAnimation": "idle",
+ "flipX": false,
+ "atlasSettings": {
+  "applyStageMatrix": false,
+  "cacheOnLoad": false,
+  "filterQuality": 1,
+  "postStageMatrixApply": false,
+  "swfMode": true,
+  "useRenderTexture": false
+ }
+}

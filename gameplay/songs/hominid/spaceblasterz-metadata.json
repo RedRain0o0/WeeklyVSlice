@@ -1,0 +1,35 @@
+{
+ "version": "2.2.9",
+ "songName": "Spaceblasterz",
+ "artist": "",
+ "offsets": { },
+ "playData": {
+  "difficulties": [
+   "normal"
+  ],
+  "characters": {
+   "player": "pico-fbi",
+   "opponent": "hominid",
+   "opponentVocals": [
+    "hominid"
+   ],
+   "playerVocals": [
+    "pico-fbi"
+   ]
+  },
+  "stage": "hominid",
+  "noteStyle": "funkin",
+  "album": "tpl-album",
+  "stickerPack": "tpl-stickers",
+  "previewEnd": 0.00125418061800776
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.7",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 150,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

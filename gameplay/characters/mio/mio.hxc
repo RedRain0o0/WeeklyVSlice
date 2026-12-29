@@ -1,27 +1,43 @@
 import funkin.play.character.SparrowCharacter;
 import funkin.play.character.CharacterType;
 import funkin.play.PlayState;
+import funkin.Conductor;
 
-class MioCharacter extends SparrowCharacter
-{
-  public function new()
-  {
+class MioCharacter extends SparrowCharacter {
+  var holdNoteRemainingLength:float = 0.0;
+
+  public function new() {
     super('mio');
   }
 
-  override function onNoteHit(event:HitNoteScriptEvent)
-  {
+  override function onUpdate(event:UpdateScriptEvent) {
+    super.onUpdate(event);
+
+    if (!isSinging()) return;
+
+    var singTimeSec:Float = singTimeSteps * (Conductor.instance.stepLengthMs / Constants.MS_PER_SEC);
+
+    if (holdNoteRemainingLength > 0) {
+      holdNoteRemainingLength -= event.elapsed;
+      if (holdNoteRemainingLength > 0) holdTimer = 0;
+    }
+  }
+
+  override function onNoteHit(event:HitNoteScriptEvent) {
     // Override the hit note animation.
-    switch (event.note.kind)
-    {
+    switch (event.note.kind) {
       case "miosing":
-        PlayState.instance.currentStage.getGirlfriend().playSingAnimation(event.note.noteData.getDirection(), false);
-        PlayState.instance.currentStage.getGirlfriend().holdTimer = 0;
-        // sustain currently isn't working
+        playSingAnimation(event.note.noteData.getDirection(), false);
+        holdTimer = 0;
+
+        if (event.note.length > 0) {
+          var noteLengthMS:float = event.note.length / Constants.MS_PER_SEC;
+          if (noteLengthMS > holdNoteRemainingLength) holdNoteRemainingLength = noteLengthMS;
+        }
+        
+        super.onNoteHit(event);
 
         return;
     }
-
-    super.onNoteHit(event);
   }
 }

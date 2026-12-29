@@ -6,9 +6,10 @@ import funkin.play.character.BaseCharacter;
 import funkin.data.character.CharacterRenderType;
 import funkin.modding.module.Module;
 import funkin.play.PlayState;
+import funkin.Conductor;
 
-class NichijouStage extends Stage
-{
+class NichijouStage extends Stage {
+  var holdNoteRemainingLength:float = 0.0;
   public function new() {
     super("nichijou");
   }
@@ -24,18 +25,34 @@ class NichijouStage extends Stage
     mai.zIndex = 1;
   }
 
+  override function onUpdate(event:UpdateScriptEvent) {
+    super.onUpdate(event);
+    var mai:BaseCharacter = getCharacter("mai");
+
+    if (!mai.isSinging()) return;
+
+    var singTimeSec:Float = mai.singTimeSteps * (Conductor.instance.stepLengthMs / Constants.MS_PER_SEC);
+
+    if (holdNoteRemainingLength > 0) {
+      holdNoteRemainingLength -= event.elapsed;
+      if (holdNoteRemainingLength > 0) mai.holdTimer = 0;
+    }
+  }
+
   override function onNoteHit(event:HitNoteScriptEvent) {
-    // Override the hit note animation.
-    switch (event.note.kind)
-    {
+    switch (event.note.kind) {
       case "maising":
         getCharacter('mai').playSingAnimation(event.note.noteData.getDirection(), false);
         getCharacter('mai').holdTimer = 0;
-      // sustain currently isn't working
 
-      return;
+        if (event.note.length > 0) {
+          var noteLengthMS:float = event.note.length / Constants.MS_PER_SEC;
+          if (noteLengthMS > holdNoteRemainingLength) holdNoteRemainingLength = noteLengthMS;
+        }
+
+        super.onNoteHit(event);
+        return;
     }
 
-    super.onNoteHit(event);
   }
 }

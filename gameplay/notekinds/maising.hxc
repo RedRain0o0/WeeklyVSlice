@@ -6,6 +6,6 @@ class MaiSingNoteKind extends NoteKind
   {
     super('maising', 'Mai Sing');
 
-    // NOTE: Implemented in mai.hxc and yuuko.hxc
+    // NOTE: Implemented in nichijou.hxc and yuuko.hxc
   }
 }

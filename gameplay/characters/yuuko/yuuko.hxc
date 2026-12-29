@@ -1,19 +1,46 @@
 import funkin.play.character.SparrowCharacter;
 import funkin.play.character.CharacterType;
 import funkin.play.PlayState;
+import funkin.Conductor;
 
-class YuukoCharacter extends SparrowCharacter
-{
-  public function new()
-  {
+class YuukoCharacter extends SparrowCharacter {
+  var holdNoteRemainingLength:float = 0.0;
+  var holdTimerSpecial:float = 0.0;
+
+  public function new() {
     super('yuuko');
   }
 
-  override function onNoteHit(event:HitNoteScriptEvent)
-  {
-    // Override the hit note animation for Mio and Mai.
-    switch (event.note.kind)
-    {
+  override function onUpdate(event:UpdateScriptEvent) {
+    super.onUpdate(event);
+
+    if (!isSinging()) return;
+
+    holdTimerSpecial += event.elapsed;
+
+    var singTimeSec:Float = singTimeSteps * (Conductor.instance.stepLengthMs / Constants.MS_PER_SEC);
+
+    if (holdNoteRemainingLength > 0) {
+      holdNoteRemainingLength -= event.elapsed;
+      if (holdNoteRemainingLength > 0) holdTimerSpecial = 0;
+    }
+
+    if (holdTimerSpecial > singTimeSec) {
+      holdTimerSpecial = 0;
+
+      var currentAnimation:String = getCurrentAnimation();
+      trace(currentAnimation);
+      //if (currentAnimation.endsWith(Constants.ANIMATION_HOLD_SUFFIX)) currentAnimation = currentAnimation.substring(0, currentAnimation.length - Constants.ANIMATION_HOLD_SUFFIX.length);
+
+      var endAnimation:String = currentAnimation + Constants.ANIMATION_END_SUFFIX;
+      if (hasAnimation(endAnimation)) playAnimation(endAnimation);
+      else dance(true);
+    }
+  }
+
+  override function onNoteHit(event:HitNoteScriptEvent) {
+    // Do not sing over Mai or Mio
+    switch (event.note.kind) {
       case "miosing":
         return;
 
@@ -22,7 +49,11 @@ class YuukoCharacter extends SparrowCharacter
       
       case _:
         super.onNoteHit(event);
+        holdTimerSpecial = 0;
+        if (event.note.length > 0) {
+          var noteLengthMS:float = event.note.length / Constants.MS_PER_SEC;
+          if (noteLengthMS > holdNoteRemainingLength) holdNoteRemainingLength = noteLengthMS;
+        }
     }
-    trace("TEST");
   }
 }

@@ -6,38 +6,53 @@ import funkin.play.character.BaseCharacter;
 import funkin.data.character.CharacterRenderType;
 import funkin.modding.module.Module;
 import funkin.play.PlayState;
+import funkin.Conductor;
 
-class NichijouStage extends Stage
-{
-    public function new()
-    {
-        super("nichijou");
+class NichijouStage extends Stage {
+  var holdNoteRemainingLength:float = 0.0;
+  public function new() {
+    super("nichijou");
+  }
+
+  override function onCreate(event) {
+    super.onCreate(event);
+    var maichar:SparrowCharacter = new SparrowCharacter("mai");
+    maichar.onCreate(event);
+    addCharacter(maichar, CharacterType.OTHER);
+    var mai:BaseCharacter = getCharacter("mai");
+    mai.x = 500;
+    mai.y = 262;
+    mai.zIndex = 1;
+  }
+
+  override function onUpdate(event:UpdateScriptEvent) {
+    super.onUpdate(event);
+    var mai:BaseCharacter = getCharacter("mai");
+
+    if (!mai.isSinging()) return;
+
+    var singTimeSec:Float = mai.singTimeSteps * (Conductor.instance.stepLengthMs / Constants.MS_PER_SEC);
+
+    if (holdNoteRemainingLength > 0) {
+      holdNoteRemainingLength -= event.elapsed;
+      if (holdNoteRemainingLength > 0) mai.holdTimer = 0;
     }
+  }
 
-    override function onCreate(event) {
-        super.onCreate(event);
-        var maichar:SparrowCharacter = new SparrowCharacter("mai");
-        maichar.onCreate(event);
-        addCharacter(maichar, CharacterType.OTHER);
-        var mai:BaseCharacter = getCharacter("mai");
-        mai.x = 500;
-        mai.y = 262;
-        mai.zIndex = 1;
-    }
-
-    override function onNoteHit(event:HitNoteScriptEvent)
-    {
-    // Override the hit note animation.
-    switch (event.note.kind)
-    {
+  override function onNoteHit(event:HitNoteScriptEvent) {
+    switch (event.note.kind) {
       case "maising":
         getCharacter('mai').playSingAnimation(event.note.noteData.getDirection(), false);
         getCharacter('mai').holdTimer = 0;
-        // sustain currently isn't working
 
+        if (event.note.length > 0) {
+          var noteLengthMS:float = event.note.length / Constants.MS_PER_SEC;
+          if (noteLengthMS > holdNoteRemainingLength) holdNoteRemainingLength = noteLengthMS;
+        }
+
+        super.onNoteHit(event);
         return;
     }
 
-    super.onNoteHit(event);
   }
 }

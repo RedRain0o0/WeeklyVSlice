@@ -1,0 +1,55 @@
+{
+ "version": "1.0.2",
+ "name": "Zardy Foolshardy",
+ "assetPath": "zardy_foolshardy",
+ "renderType": "sparrow",
+ "scale": 1,
+ "healthIcon": {
+  "flipX": false,
+  "id": "zardy",
+  "isPixel": false,
+  "offsets": [0, 0],
+  "scale": 1,
+  "shouldBop": true
+ },
+ "offsets": [-80, 30],
+ "cameraOffsets": [40, 70],
+ "isPixel": false,
+ "singTime": 8,
+ "animations": [
+  {
+   "name": "idle",
+   "prefix": "idle"
+  },
+  {
+   "name": "singLEFT",
+   "offsets": [67, -34],
+   "prefix": "left"
+  },
+  {
+   "name": "singDOWN",
+   "offsets": [-66, -152],
+   "prefix": "down"
+  },
+  {
+   "name": "singUP",
+   "offsets": [-50, 30],
+   "prefix": "up"
+  },
+  {
+   "name": "singRIGHT",
+   "offsets": [-127, -78],
+   "prefix": "right"
+  }
+ ],
+ "startingAnimation": "idle",
+ "flipX": false,
+ "atlasSettings": {
+  "applyStageMatrix": false,
+  "cacheOnLoad": false,
+  "filterQuality": 1,
+  "postStageMatrixApply": false,
+  "swfMode": true,
+  "useRenderTexture": false
+ }
+}

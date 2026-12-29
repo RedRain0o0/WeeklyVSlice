@@ -1,0 +1,76 @@
+{
+ "version": "1.0.2",
+ "name": "Farmerbfzardy",
+ "assetPath": "farmerbfzardy",
+ "renderType": "sparrow",
+ "scale": 1,
+ "healthIcon": {
+  "flipX": false,
+  "id": "bffarmer",
+  "isPixel": false,
+  "offsets": [0, 0],
+  "scale": 1,
+  "shouldBop": true
+ },
+ "offsets": [5, 340],
+ "cameraOffsets": [5, 9],
+ "isPixel": false,
+ "singTime": 8,
+ "animations": [
+  {
+   "name": "idle",
+   "offsets": [-1, -2],
+   "prefix": "idle"
+  },
+  {
+   "name": "singLEFT",
+   "offsets": [16, -8],
+   "prefix": "left"
+  },
+  {
+   "name": "singDOWN",
+   "offsets": [-6, -53],
+   "prefix": "down"
+  },
+  {
+   "name": "singUP",
+   "offsets": [-41, 54],
+   "prefix": "up"
+  },
+  {
+   "name": "singRIGHT",
+   "offsets": [-53, -10],
+   "prefix": "right"
+  },
+  {
+   "name": "missdown",
+   "offsets": [-7, -52],
+   "prefix": "missdown"
+  },
+  {
+   "name": "missleft",
+   "offsets": [16, -7],
+   "prefix": "missleft"
+  },
+  {
+   "name": "missright",
+   "offsets": [-54, -12],
+   "prefix": "missright"
+  },
+  {
+   "name": "missup",
+   "offsets": [-42, 54],
+   "prefix": "missup"
+  }
+ ],
+ "startingAnimation": "idle",
+ "flipX": true,
+ "atlasSettings": {
+  "applyStageMatrix": false,
+  "cacheOnLoad": false,
+  "filterQuality": 1,
+  "postStageMatrixApply": false,
+  "swfMode": true,
+  "useRenderTexture": false
+ }
+}

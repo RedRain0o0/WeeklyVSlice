@@ -1,0 +1,112 @@
+{
+ "version": "1.0.2",
+ "name": "Maze (Zardyy)",
+ "props": [
+  {
+   "assetPath": "sky",
+   "isPixel": true,
+   "name": "Sky",
+   "position": [-650, -650],
+   "scale": 1,
+   "scroll": [0.5, 0.5]
+  },
+  {
+   "assetPath": "moon",
+   "name": "Moon",
+   "position": [-650, -650],
+   "scale": 1,
+   "scroll": [0.5, 0.5],
+   "zIndex": 1
+  },
+  {
+   "assetPath": "backbackPlants",
+   "name": "BackBackPlants",
+   "position": [-50, -50],
+   "scale": 1,
+   "scroll": [0.9, 0.9],
+   "zIndex": 2
+  },
+  {
+   "assetPath": "backPlants",
+   "isPixel": true,
+   "name": "BackPlants",
+   "position": [0, 0],
+   "scale": 1,
+   "scroll": [0.95, 0.95],
+   "zIndex": 3
+  },
+  {
+   "animations": [
+    {
+     "looped": true,
+     "name": "idle",
+     "prefix": "cablecrow"
+    }
+   ],
+   "assetPath": "cablecrow",
+   "name": "Cablecrow",
+   "position": [615, 1150],
+   "scale": 1,
+   "startingAnimation": "idle",
+   "zIndex": 4
+  },
+  {
+   "assetPath": "ground",
+   "isPixel": true,
+   "name": "Ground",
+   "position": [0, 0],
+   "scale": 1,
+   "zIndex": 5
+  },
+  {
+   "assetPath": "frontFence",
+   "name": "FrontFence",
+   "position": [0, 0],
+   "scale": 1,
+   "zIndex": 301
+  },
+  {
+   "assetPath": "frontPlants",
+   "name": "FrontPlants",
+   "position": [50, 100],
+   "scale": 1,
+   "scroll": [1.1, 1.1],
+   "zIndex": 302
+  },
+  {
+   "assetPath": "gradientMULTIPLY",
+   "blend": "multiply",
+   "name": "GradientMULTIPLY",
+   "position": [0, 0],
+   "scale": 1,
+   "zIndex": 303
+  },
+  {
+   "assetPath": "moonlightSCREEN",
+   "blend": "screen",
+   "name": "MoonlightSCREEN",
+   "position": [-650, -650],
+   "scale": 1,
+   "scroll": [0.5, 0.5],
+   "zIndex": 304
+  }
+ ],
+ "characters": {
+  "bf": {
+   "cameraOffsets": [-100, -100],
+   "position": [1965, 1305],
+   "zIndex": 300
+  },
+  "dad": {
+   "cameraOffsets": [0, 75],
+   "position": [890, 1160],
+   "zIndex": 200
+  },
+  "gf": {
+   "cameraOffsets": [0, 0],
+   "position": [1335, 800],
+   "zIndex": 100
+  }
+ },
+ "cameraZoom": 0.65
+}

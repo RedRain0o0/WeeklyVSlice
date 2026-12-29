@@ -1,0 +1,36 @@
+{
+ "version": "1.0.2",
+ "name": "Farmergfzardy",
+ "assetPath": "farmergfzardy",
+ "renderType": "sparrow",
+ "scale": 1,
+ "healthIcon": {
+  "flipX": false,
+  "id": "gf",
+  "isPixel": false,
+  "offsets": [0, 0],
+  "scale": 1,
+  "shouldBop": true
+ },
+ "offsets": [120, 610],
+ "cameraOffsets": [-220, 10],
+ "isPixel": false,
+ "singTime": 8,
+ "animations": [
+  {
+   "name": "gfFarmer",
+   "offsets": [0, -9],
+   "prefix": "GF FARMER"
+  }
+ ],
+ "startingAnimation": "idle",
+ "flipX": false,
+ "atlasSettings": {
+  "applyStageMatrix": false,
+  "cacheOnLoad": false,
+  "filterQuality": 1,
+  "postStageMatrixApply": false,
+  "swfMode": true,
+  "useRenderTexture": false
+ }
+}

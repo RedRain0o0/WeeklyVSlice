@@ -1,0 +1,51 @@
+import funkin.play.stage.Stage;
+import funkin.play.PlayState;
+import funkin.play.Countdown;
+
+class Nevada extends Stage {
+  var blackScreen:FunkinSprite;
+  var somewhere:FunkinSprite;
+  var playIcon:FunkinSprite;
+
+  public function new() {
+    super('nevada');
+  }
+
+  override function onCreate(event) {
+    super.onCreate(event);
+
+    blackScreen = getNamedProp("BlackScreen");
+    blackScreen.cameras = [PlayState.instance.camCutscene];
+    blackScreen.zIndex = -10000;
+
+    somewhere = getNamedProp("Somewhere");
+    somewhere.cameras = [PlayState.instance.camCutscene];
+    somewhere.zIndex = -9000;
+
+    playIcon = getNamedProp("Play");
+    playIcon.cameras = [PlayState.instance.camCutscene];
+    playIcon.zIndex = -8000;
+
+    var introPico:FunkinSprite = getNamedProp("IntroPico");
+    introPico.cameras = [PlayState.instance.camHUD];
+    introPico.zIndex = -101;
+
+    var introHank:FunkinSprite = getNamedProp("IntroHank");
+    introHank.cameras = [PlayState.instance.camHUD];
+    introHank.zIndex = -102;
+  }
+  
+  override function onSongLoaded(event:SongLoadScriptEvent):Void {
+    super.onSongLoaded(event);
+    //PlayState.instance. // Camera needs to be set
+    PlayState.instance.camHUD.alpha = 0;
+    blackScreen.alpha = 1;
+    somewhere.alpha = 0;
+    playIcon.visible = false;
+  };
+
+  override function onCountdownStart(event) {
+    super.onCountdownStart(event);
+    Countdown.skipCountdown(); // Doesnt Work. Fix
+  }
+}

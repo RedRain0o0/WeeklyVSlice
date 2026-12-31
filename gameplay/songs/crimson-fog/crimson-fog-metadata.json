@@ -1,0 +1,37 @@
+{
+ "version": "2.2.9",
+ "songName": "Crimson Fog",
+ "artist": "KatAnims",
+ "charter": "Kye_VL",
+ "offsets": { },
+ "playData": {
+  "difficulties": [
+   "normal"
+  ],
+  "characters": {
+   "player": "pico",
+   "opponent": "hank",
+   "opponentVocals": [
+    "hank"
+   ],
+   "playerVocals": [
+    "pico"
+   ]
+  },
+  "stage": "nevada",
+  "noteStyle": "funkin",
+  "album": "tpl-album",
+  "stickerPack": "tpl-stickers",
+  "previewStart": 0.0341981138229031,
+  "previewEnd": 0.136792455291612
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.7",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 174,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+import haxe.ds.StringMap;
+import flixel.tweens.FlxTween;
+import flixel.tweens.FlxEase;
+import flixel.effects.FlxFlicker;
+import flixel.util.FlxTimer;
+import funkin.play.event.SongEvent;
+import funkin.data.character.CharacterDataParser;
+import funkin.data.character.CharacterData;
+import funkin.play.PlayState;
+import funkin.data.event.SongEventSchema.SongEventFieldType;
+import funkin.Conductor;
+
+class CrimsonFogEvent extends SongEvent {
+  static final DEFAULT_DURATION:Float = 4.0;
+  static final DEFAULT_CAMERA_EASE:String = 'linear';
+  static final DEFAULT_OPACITY:Float = 0.5;
+
+  public var iconTween:Null<FlxTween>;
+
+  public function new()
+  {
+    super('CrimsonFogEvent');
+  }
+
+  override function handleEvent(data) {
+    if (PlayState.instance == null || PlayState.instance.currentStage == null) return;
+    if (PlayState.instance.isMinimalMode) return;
+
+    var stage = PlayState.instance.currentStage;
+    var eventType = data.getString('eventType');
+
+    switch (eventType) {
+      case 'intro':
+        FlxTween.tween(PlayState.instance.camGame, {y:200}, 5.5, {
+          ease: FlxEase.smootherStepInOut,
+          onComplete: function(tween:FlxTween) {
+            // turn off force point camera
+            FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 2, {ease: FlxEase.expoOut});
+            FlxTween.tween(FlxG.camera, {zoom: 0.7}, 2, {ease: FlxEase.expoOut});
+          }
+        });
+        FlxTween.tween(stage.getNamedProp("BlackScreen"), {alpha: 0}, 5.0, {ease: FlxEase.expoOut, startDelay: 1.75});
+      case 'playFlicker':
+        var playIcon = stage.getNamedProp("Play");
+        playIcon.visible = true;
+        FlxFlicker.flicker(playIcon, 8, 1.0, false);
+      case 'somewhereFade':
+        var somewhere = stage.getNamedProp("Somewhere");
+        FlxTween.tween(somewhere, {alpha: 1}, 1.0, {
+          ease: FlxEase.linear,
+          onComplete: function(tween:FlxTween) {
+            new FlxTimer().start(6, function(timer:FlxTimer) {
+              FlxTween.tween(somewhere, {alpha: 0}, 1.0, {ease: FlxEase.linear});
+            });
+          }
+        });
+      case 'introPico':
+        FlxTween.tween(stage.getNamedProp("IntroPico"), {x: 0}, 1.5, {ease: FlxEase.expoOut});
+      case 'introHank':
+        FlxTween.tween(stage.getNamedProp("IntroHank"), {x: 0}, 1.5, {ease: FlxEase.expoOut});
+      case 'introFlash':
+        PlayState.instance.camHUD.flash(0xFFFFFFFF, 1.0);
+        FlxTween.tween(stage.getNamedProp("IntroPico"), {x: 1280}, 1.5, {ease: FlxEase.expoOut});
+        FlxTween.tween(stage.getNamedProp("IntroHank"), {x: -1280}, 1.5, {ease: FlxEase.expoOut});
+    }
+  }
+
+  override function getTitle() {
+    return 'Crimson Fog Event';
+  }
+
+  override function getEventSchema() {
+    return [
+      {
+        name: 'eventType',
+        title: 'Event Type',
+        defaultValue: 'introFlash',
+        type: SongEventFieldType.ENUM,
+        keys: [
+          'Pico Intro' => 'introPico',
+          'Hank Intro' => 'introHank',
+          'Intro Flash' => 'introFlash',
+          'Flicker Play' => 'playFlicker',
+          'Somewhere...' => 'somewhereFade',
+          'Intro' => 'intro'
+        ]
+      }
+    ];
+  }
+}

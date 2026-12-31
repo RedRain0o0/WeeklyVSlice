@@ -10,6 +10,7 @@ import funkin.Conductor;
 
 class NichijouStage extends Stage {
   var holdNoteRemainingLength:float = 0.0;
+  
   public function new() {
     super("nichijou");
   }

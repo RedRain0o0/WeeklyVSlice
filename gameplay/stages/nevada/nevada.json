@@ -1,0 +1,111 @@
+{
+ "version": "1.0.2",
+ "name": "Nevada",
+ "props": [
+  {
+   "assetPath": "sky",
+   "name": "Sky",
+   "position": [-855, -825],
+   "scale": 1,
+   "scroll": [0.85, 0.85]
+  },
+  {
+   "assetPath": "mountains",
+   "name": "Mountains",
+   "position": [284, 303],
+   "scale": 1,
+   "scroll": [0.9, 0.9],
+   "zIndex": 1
+  },
+  {
+   "assetPath": "buildings",
+   "name": "Buildings",
+   "position": [-115, -411],
+   "scale": 1,
+   "scroll": [0.95, 1],
+   "zIndex": 2
+  },
+  {
+   "assetPath": "nevada_floor",
+   "name": "Floor",
+   "position": [-811, -25],
+   "scale": 1,
+   "zIndex": 3
+  },
+  {
+   "assetPath": "spritemap1",
+   "name": "Grunt",
+   "position": [-225, 258],
+   "scale": 1,
+   "zIndex": 4
+  },
+  {
+   "assetPath": "building_hole",
+   "name": "BuildingHole",
+   "position": [-844, -559],
+   "scale": 1,
+   "zIndex": 5
+  },
+  {
+   "assetPath": "#000000",
+   "name": "BlackScreen",
+   "position": [0, 0],
+   "scale": [
+	1280,
+	720
+],
+   "scroll": [0, 0],
+   "zIndex": 500
+  },
+  {
+   "assetPath": "somewhere",
+   "name": "Somewhere",
+   "position": [216, 176],
+   "scale": 1,
+   "scroll": [0, 0],
+   "zIndex": 510
+  },
+  {
+   "assetPath": "Intro_Pico",
+   "name": "IntroPico",
+   "position": [1280, 0],
+   "scale": 1,
+   "scroll": [0, 0],
+   "zIndex": 520
+  },
+  {
+   "assetPath": "Intro_Hank",
+   "name": "IntroHank",
+   "position": [-1280, 0],
+   "scale": 1,
+   "scroll": [0, 0],
+   "zIndex": 530
+  },
+  {
+   "assetPath": "play",
+   "name": "Play",
+   "position": [0, 0],
+   "scale": 1,
+   "scroll": [0, 0],
+   "zIndex": 550
+  }
+ ],
+ "characters": {
+  "bf": {
+   "cameraOffsets": [0, -75],
+   "position": [1115, 710],
+   "zIndex": 300
+  },
+  "dad": {
+   "cameraOffsets": [-50, -75],
+   "position": [480, 135],
+   "zIndex": 200
+  },
+  "gf": {
+   "cameraOffsets": [0, 0],
+   "position": [580, 0],
+   "zIndex": 100
+  }
+ },
+ "cameraZoom": 0.7
+}

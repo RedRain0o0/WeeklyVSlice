@@ -4,7 +4,9 @@
   "titleAsset": "ui/story-mode/levels/tweak3",
   "background": "#F9CF51",
   "songs": [
-    "mental-temple"
+    "mental-temple",
+    "spaceblasterz",
+    "crimson-fog"
   ],
   "props": []
 }

@@ -1,0 +1,76 @@
+{
+ "version": "1.0.2",
+ "name": "Pico (Tweaking)",
+ "assetPath": "tweaking-pico",
+ "renderType": "sparrow",
+ "scale": 1,
+ "healthIcon": {
+  "flipX": false,
+  "id": "tweaking-pico",
+  "isPixel": false,
+  "offsets": [0, 0],
+  "scale": 1,
+  "shouldBop": true
+ },
+ "offsets": [0, 0],
+ "cameraOffsets": [170, 70],
+ "isPixel": false,
+ "singTime": 4,
+ "animations": [
+  {
+   "name": "idle",
+   "offsets": [-3, 0],
+   "prefix": "Pico Idle Dance"
+  },
+  {
+   "name": "singLEFT",
+   "offsets": [87, -11],
+   "prefix": "Pico NOTE LEFT0"
+  },
+  {
+   "name": "singDOWN",
+   "offsets": [92, -83],
+   "prefix": "Pico Down Note0"
+  },
+  {
+   "name": "singUP",
+   "offsets": [14, 22],
+   "prefix": "pico Up note0"
+  },
+  {
+   "name": "singRIGHT",
+   "offsets": [-53, 1],
+   "prefix": "Pico Note Right0"
+  },
+  {
+   "name": "singLEFTmiss",
+   "offsets": [87, 24],
+   "prefix": "Pico NOTE LEFT miss"
+  },
+  {
+   "name": "singDOWNmiss",
+   "offsets": [89, -40],
+   "prefix": "Pico Down Note MISS0"
+  },
+  {
+   "name": "singUPmiss",
+   "offsets": [22, 58],
+   "prefix": "pico Up note miss0"
+  },
+  {
+   "name": "singRIGHTmiss",
+   "offsets": [-43, 47],
+   "prefix": "Pico Note Right Miss0"
+  }
+ ],
+ "startingAnimation": "idle",
+ "flipX": true,
+ "atlasSettings": {
+  "applyStageMatrix": false,
+  "cacheOnLoad": false,
+  "filterQuality": 1,
+  "postStageMatrixApply": false,
+  "swfMode": true,
+  "useRenderTexture": false
+ }
+}

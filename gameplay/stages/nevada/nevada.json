@@ -50,10 +50,7 @@
    "assetPath": "#000000",
    "name": "BlackScreen",
    "position": [0, 0],
-   "scale": [
-	1280,
-	720
-],
+   "scale": 1,
    "scroll": [0, 0],
    "zIndex": 500
   },

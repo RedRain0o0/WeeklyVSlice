@@ -49,7 +49,7 @@ class Nevada extends Stage {
     somewhere.alpha = 0;
     playIcon.visible = false;
     introPico.x = FlxG.width;
-    introHank.x = -FlxG.width;
+    introHank.x = -1280;
   };
 
   override function onCountdownStart(event) {

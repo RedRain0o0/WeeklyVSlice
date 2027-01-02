@@ -6,27 +6,22 @@ class Maze extends Stage {
   var blackScreen:FunkinSprite;
 
   public function new() {
-    super('nevada');
+    super('maze');
   }
 
   override function onCreate(event) {
     super.onCreate(event);
 
-    blackScreen = getNamedProp("BlackScreen");
-    blackScreen.cameras = [PlayState.instance.camCutscene];
-    blackScreen.scale.set(FlxG.width, FlxG.height);
+    //blackScreen = getNamedProp("BlackScreen");
+    //blackScreen.cameras = [PlayState.instance.camCutscene];
+    //blackScreen.scale.set(FlxG.width, FlxG.height);
 
-    blackScreen.zIndex = -10000;
+    //blackScreen.zIndex = -10000;
   }
   
   override function onSongLoaded(event:SongLoadScriptEvent):Void {
     super.onSongLoaded(event);
-    var offset = 0;
-    for (strumlineNote in PlayState.instance.playerStrumline.strumlineNotes) {
-      offset += 10;
-      strumlineNote.y += offset;
-    }
-    blackScreen.alpha = 1;
+    //blackScreen.alpha = 1;
     PlayState.instance.iconP2.alpha = 0;
     PlayState.instance.currentStage.getOpponent().alpha = 0;
   };

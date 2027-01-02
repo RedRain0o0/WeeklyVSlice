@@ -1,12 +1,12 @@
 {
  "version": "1.0.2",
  "name": "Zardy Foolshardy",
- "assetPath": "zardy_foolshardy",
+ "assetPath": "zardyy",
  "renderType": "sparrow",
  "scale": 1,
  "healthIcon": {
   "flipX": false,
-  "id": "zardy",
+  "id": "zardyy",
   "isPixel": false,
   "offsets": [0, 0],
   "scale": 1,

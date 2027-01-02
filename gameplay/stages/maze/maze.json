@@ -93,18 +93,18 @@
  ],
  "characters": {
   "bf": {
-   "cameraOffsets": [-100, -100],
+   "cameraOffsets": [-100, 240],
    "position": [1965, 1305],
    "zIndex": 300
   },
   "dad": {
-   "cameraOffsets": [0, 75],
-   "position": [890, 1160],
+   "cameraOffsets": [45, -65],
+   "position": [1250, 1880],
    "zIndex": 200
   },
   "gf": {
    "cameraOffsets": [0, 0],
-   "position": [1335, 800],
+   "position": [1395, 660],
    "zIndex": 100
   }
  },

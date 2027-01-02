@@ -1,0 +1,38 @@
+import funkin.play.stage.Stage;
+import funkin.play.PlayState;
+import funkin.play.Countdown;
+
+class Maze extends Stage {
+  var blackScreen:FunkinSprite;
+
+  public function new() {
+    super('nevada');
+  }
+
+  override function onCreate(event) {
+    super.onCreate(event);
+
+    blackScreen = getNamedProp("BlackScreen");
+    blackScreen.cameras = [PlayState.instance.camCutscene];
+    blackScreen.scale.set(FlxG.width, FlxG.height);
+
+    blackScreen.zIndex = -10000;
+  }
+  
+  override function onSongLoaded(event:SongLoadScriptEvent):Void {
+    super.onSongLoaded(event);
+    var offset = 0;
+    for (strumlineNote in PlayState.instance.playerStrumline.strumlineNotes) {
+      offset += 10;
+      strumlineNote.y += offset;
+    }
+    blackScreen.alpha = 1;
+    PlayState.instance.iconP2.alpha = 0;
+    PlayState.instance.currentStage.getOpponent().alpha = 0;
+  };
+
+  override function onCountdownStart(event) {
+    super.onCountdownStart(event);
+    Countdown.skipCountdown(); // Doesnt Work. Fix
+  }
+}
